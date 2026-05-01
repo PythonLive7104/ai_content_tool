@@ -1,0 +1,14 @@
+@import url('https://rsms.me/inter/inter.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply min-h-screen bg-zinc-50 text-zinc-900 antialiased transition-colors duration-200 dark:bg-[#121212] dark:text-zinc-100;
+  }
+}
